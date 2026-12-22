@@ -79,11 +79,19 @@
     "msgpackr": "^2.0.5",
     "tweetnacl": "^1.0.3",
     "websocket": "^1.0.34",
-    "ws": "^8.21.3",
+    "ws": "^8.23.4",
     "yargs": "^18.1.0"
   },
   "overrides": {
-    "ws": "^8.21.3"
+    "ws": "$ws",
+    "mocha": {
+      "glob": "^14.0.9",
+      "minimatch": "^11.0.21"
+    },
+    "test-exclude": {
+      "glob": "^14.0.9",
+      "minimatch": "^11.0.21"
+    }
   },
   "repository": {
     "type": "git",
