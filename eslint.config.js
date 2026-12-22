@@ -65,6 +65,10 @@ export default tseslint.config(
             // collapsing them into ternaries / inverted guards hurts readability.
             'unicorn/prefer-ternary'           : 'off',
             'unicorn/prefer-early-return'      : 'off',
+            // Public Wampy methods and callbacks use optional positional parameters.
+            'unicorn/prefer-options-parameter': 'off',
+            // Explicit fallbacks also handle null or falsy values; defaults only handle undefined.
+            'unicorn/prefer-default-parameters': 'off',
         }
     },
     {

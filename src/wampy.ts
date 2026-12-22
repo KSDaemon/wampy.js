@@ -217,9 +217,9 @@ class Wampy {
         };
 
         if (this._isPlainObject(options)) {
-            this._options = { ...this._options, ...options as WampyOptions };
+            this._options = { ...this._options, ...(options as WampyOptions) };
         } else if (this._isPlainObject(url)) {
-            this._options = { ...this._options, ...url as WampyOptions };
+            this._options = { ...this._options, ...(url as WampyOptions) };
         }
     }
 
@@ -1264,7 +1264,7 @@ class Wampy {
             return;
         }
 
-        this._options = { ...this._options, ...newOptions as WampyOptions };
+        this._options = { ...this._options, ...(newOptions as WampyOptions) };
         return this;
     }
 
